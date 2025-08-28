@@ -1,0 +1,17 @@
+```python
+import random
+
+list_of_things = ['apple', 'banana', 'orange', 'grape', 'kiwi']
+random_thing = random.choice(list_of_things)
+
+if random_thing == 'apple':
+    print("You picked an apple")
+elif random_thing == 'banana':
+    print("You picked a banana")
+elif random_thing == 'orange':
+    print("You picked an orange")
+elif random_thing == 'grape':
+    print("You picked a grape")
+else:
+    print("You picked a kiwi")
+```
